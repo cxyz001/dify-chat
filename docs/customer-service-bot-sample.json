@@ -1,0 +1,12 @@
+{
+  "name": "客服机器人",
+  "mode": "chat",
+  "description": "智能客服机器人测试应用，支持售前咨询、订单查询、退换货售后与常见 FAQ 问答",
+  "tags": ["客服", "测试", "机器人"],
+  "isEnabled": 1,
+  "apiBase": "https://api.dify.ai/v1",
+  "apiKey": "app-customer-service-bot-test",
+  "enableAnswerForm": false,
+  "enableUpdateInputAfterStarts": false,
+  "enableAnnotation": false
+}
